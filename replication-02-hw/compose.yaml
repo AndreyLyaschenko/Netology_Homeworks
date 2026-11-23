@@ -1,0 +1,71 @@
+x-mysql-common: &mysql-common
+  image: mysql:8.0.46
+  restart: unless-stopped
+  mem_limit: 768m
+  cpus: 1.0
+  command:
+    - --innodb-buffer-pool-size=128M
+    - --max-connections=50
+    - --performance-schema=OFF
+  environment:
+    MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Set password in .env}
+    MYSQL_DATABASE: bookstore
+  healthcheck:
+    test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 --silent"]
+    interval: 10s
+    timeout: 5s
+    retries: 20
+    start_period: 60s
+
+services:
+  vertical-users:
+    <<: *mysql-common
+    container_name: vertical-users
+    ports:
+      - "127.0.0.1:3311:3306"
+    volumes:
+      - vertical_users_data:/var/lib/mysql
+      - ./sql/vertical/users.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+
+  vertical-books:
+    <<: *mysql-common
+    container_name: vertical-books
+    ports:
+      - "127.0.0.1:3312:3306"
+    volumes:
+      - vertical_books_data:/var/lib/mysql
+      - ./sql/vertical/books.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+
+  vertical-stores:
+    <<: *mysql-common
+    container_name: vertical-stores
+    ports:
+      - "127.0.0.1:3313:3306"
+    volumes:
+      - vertical_stores_data:/var/lib/mysql
+      - ./sql/vertical/stores.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+
+  horizontal-shard-0:
+    <<: *mysql-common
+    container_name: horizontal-shard-0
+    ports:
+      - "127.0.0.1:3321:3306"
+    volumes:
+      - horizontal_shard_0_data:/var/lib/mysql
+      - ./sql/horizontal/shard-0.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+
+  horizontal-shard-1:
+    <<: *mysql-common
+    container_name: horizontal-shard-1
+    ports:
+      - "127.0.0.1:3322:3306"
+    volumes:
+      - horizontal_shard_1_data:/var/lib/mysql
+      - ./sql/horizontal/shard-1.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+
+volumes:
+  vertical_users_data:
+  vertical_books_data:
+  vertical_stores_data:
+  horizontal_shard_0_data:
+  horizontal_shard_1_data:
