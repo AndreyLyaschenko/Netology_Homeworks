@@ -1,0 +1,19 @@
+# Nmap 7.98 scan initiated Thu Dec 10 00:20:55 2026 as: nmap -e enp0s8 -sU -n -Pn -p 53,67,69,111,123,137,138,161,500,2049,9999 --reason -oN results/06-udp-scan.txt 192.168.77.20
+Nmap scan report for 192.168.77.20
+Host is up, received arp-response (0.0038s latency).
+
+PORT     STATE         SERVICE     REASON
+53/udp   open|filtered domain      no-response
+67/udp   closed        dhcps       port-unreach ttl 64
+69/udp   open|filtered tftp        no-response
+111/udp  open          rpcbind     udp-response ttl 64
+123/udp  closed        ntp         port-unreach ttl 64
+137/udp  open          netbios-ns  udp-response ttl 64
+138/udp  open|filtered netbios-dgm no-response
+161/udp  closed        snmp        port-unreach ttl 64
+500/udp  closed        isakmp      port-unreach ttl 64
+2049/udp open          nfs         udp-response ttl 64
+9999/udp closed        distinct    port-unreach ttl 64
+MAC Address: 08:00:27:7C:F4:23 (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Thu Dec 10 00:20:59 2026 -- 1 IP address (1 host up) scanned in 3.80 seconds
