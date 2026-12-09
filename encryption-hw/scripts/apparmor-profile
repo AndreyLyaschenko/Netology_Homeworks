@@ -1,0 +1,8 @@
+#include <tunables/global>
+
+/opt/netology-apparmor/lab-cat {
+    #include <abstractions/base>
+
+    /opt/netology-apparmor/lab-cat mr,
+    /opt/netology-apparmor/public.txt r,
+}

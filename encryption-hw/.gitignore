@@ -1,0 +1,9 @@
+*.img
+*.iso
+*.key
+*.pem
+*.tar.gz
+*passphrase*
+*paraphrase*
+*wrapped-passphrase*
+.env
