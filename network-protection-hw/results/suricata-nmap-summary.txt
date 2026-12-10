@@ -1,0 +1,7 @@
+      4 GPL ICMP PING *NIX
+      4 ET SCAN Nmap Scripting Engine User-Agent Detected (Nmap Scripting Engine)
+      3 ET SCAN Suspicious inbound to mySQL port 3306
+      3 ET SCAN Suspicious inbound to PostgreSQL port 5432
+      3 ET SCAN Suspicious inbound to Oracle SQL port 1521
+      3 ET SCAN Suspicious inbound to MSSQL port 1433
+      2 ET SCAN Potential VNC Scan 5800-5820

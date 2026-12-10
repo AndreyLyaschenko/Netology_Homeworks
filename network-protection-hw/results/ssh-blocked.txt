@@ -1,0 +1,14 @@
+2026-12-10T23:33:36+03:00
+===== ICMP =====
+PING 192.168.56.10 (192.168.56.10) 56(84) bytes of data.
+64 bytes from 192.168.56.10: icmp_seq=1 ttl=64 time=0.813 ms
+64 bytes from 192.168.56.10: icmp_seq=2 ttl=64 time=0.498 ms
+64 bytes from 192.168.56.10: icmp_seq=3 ttl=64 time=0.582 ms
+
+--- 192.168.56.10 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2008ms
+rtt min/avg/max/mdev = 0.498/0.631/0.813/0.133 ms
+===== SSH =====
+(UNKNOWN) [192.168.56.10] 22 (ssh) : Connection refused
+===== HTTP =====
+(UNKNOWN) [192.168.56.10] 80 (http) open

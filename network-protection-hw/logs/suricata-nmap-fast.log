@@ -1,0 +1,22 @@
+12/10/2026-22:56:54.574184  [**] [1:2100366:8] GPL ICMP PING *NIX [**] [Classification: Misc activity] [Priority: 3] {ICMP} 192.168.56.20:8 -> 192.168.56.10:0
+12/10/2026-22:56:55.575927  [**] [1:2100366:8] GPL ICMP PING *NIX [**] [Classification: Misc activity] [Priority: 3] {ICMP} 192.168.56.20:8 -> 192.168.56.10:0
+12/10/2026-22:56:56.596608  [**] [1:2100366:8] GPL ICMP PING *NIX [**] [Classification: Misc activity] [Priority: 3] {ICMP} 192.168.56.20:8 -> 192.168.56.10:0
+12/10/2026-22:56:57.622635  [**] [1:2100366:8] GPL ICMP PING *NIX [**] [Classification: Misc activity] [Priority: 3] {ICMP} 192.168.56.20:8 -> 192.168.56.10:0
+12/10/2026-23:03:39.877111  [**] [1:2010937:3] ET SCAN Suspicious inbound to mySQL port 3306 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.56.20:52536 -> 192.168.56.10:3306
+12/10/2026-23:03:39.966952  [**] [1:2010939:3] ET SCAN Suspicious inbound to PostgreSQL port 5432 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.56.20:52044 -> 192.168.56.10:5432
+12/10/2026-23:03:39.900636  [**] [1:2010936:3] ET SCAN Suspicious inbound to Oracle SQL port 1521 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.56.20:53638 -> 192.168.56.10:1521
+12/10/2026-23:03:39.927625  [**] [1:2010935:3] ET SCAN Suspicious inbound to MSSQL port 1433 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.56.20:56912 -> 192.168.56.10:1433
+12/10/2026-23:03:39.903935  [**] [1:2002910:6] ET SCAN Potential VNC Scan 5800-5820 [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.56.20:55628 -> 192.168.56.10:5815
+12/10/2026-23:06:17.744584  [**] [1:2010937:3] ET SCAN Suspicious inbound to mySQL port 3306 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.56.20:55580 -> 192.168.56.10:3306
+12/10/2026-23:06:17.753155  [**] [1:2010936:3] ET SCAN Suspicious inbound to Oracle SQL port 1521 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.56.20:55580 -> 192.168.56.10:1521
+12/10/2026-23:06:17.776894  [**] [1:2002910:6] ET SCAN Potential VNC Scan 5800-5820 [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.56.20:55580 -> 192.168.56.10:5815
+12/10/2026-23:06:17.807566  [**] [1:2010939:3] ET SCAN Suspicious inbound to PostgreSQL port 5432 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.56.20:55580 -> 192.168.56.10:5432
+12/10/2026-23:06:17.830135  [**] [1:2010935:3] ET SCAN Suspicious inbound to MSSQL port 1433 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.56.20:55580 -> 192.168.56.10:1433
+12/10/2026-23:07:09.859037  [**] [1:2010937:3] ET SCAN Suspicious inbound to mySQL port 3306 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.56.20:36404 -> 192.168.56.10:3306
+12/10/2026-23:07:09.869036  [**] [1:2010936:3] ET SCAN Suspicious inbound to Oracle SQL port 1521 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.56.20:36404 -> 192.168.56.10:1521
+12/10/2026-23:07:09.925117  [**] [1:2010935:3] ET SCAN Suspicious inbound to MSSQL port 1433 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.56.20:36404 -> 192.168.56.10:1433
+12/10/2026-23:07:10.157394  [**] [1:2010939:3] ET SCAN Suspicious inbound to PostgreSQL port 5432 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.56.20:36404 -> 192.168.56.10:5432
+12/10/2026-23:07:16.368293  [**] [1:2009358:8] ET SCAN Nmap Scripting Engine User-Agent Detected (Nmap Scripting Engine) [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.56.20:52784 -> 192.168.56.10:80
+12/10/2026-23:07:16.367340  [**] [1:2009358:8] ET SCAN Nmap Scripting Engine User-Agent Detected (Nmap Scripting Engine) [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.56.20:52770 -> 192.168.56.10:80
+12/10/2026-23:07:16.373314  [**] [1:2009358:8] ET SCAN Nmap Scripting Engine User-Agent Detected (Nmap Scripting Engine) [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.56.20:52800 -> 192.168.56.10:80
+12/10/2026-23:07:16.374400  [**] [1:2009358:8] ET SCAN Nmap Scripting Engine User-Agent Detected (Nmap Scripting Engine) [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.56.20:52808 -> 192.168.56.10:80

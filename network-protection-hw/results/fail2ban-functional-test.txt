@@ -1,0 +1,27 @@
+===== FAIL2BAN FUNCTIONAL TEST =====
+Student: Andrey Lyaschenko
+
+===== PROTECTION PARAMETERS =====
+maxretry: 5
+findtime: 600
+bantime: 600
+
+===== DETECTION AND BLOCKING =====
+2026-12-10 22:53:55,619 fail2ban.filter         [12977]: INFO    [sshd] Found 192.168.56.10 - 2026-12-10 22:53:35
+2026-12-10 22:53:55,622 fail2ban.filter         [12977]: INFO    [sshd] Found 192.168.56.10 - 2026-12-10 22:53:38
+2026-12-10 22:53:55,623 fail2ban.filter         [12977]: INFO    [sshd] Found 192.168.56.10 - 2026-12-10 22:53:52
+2026-12-10 22:55:53,818 fail2ban.filter         [12977]: INFO    [sshd] Found 192.168.56.10 - 2026-12-10 22:55:53
+2026-12-10 22:55:57,321 fail2ban.filter         [12977]: INFO    [sshd] Found 192.168.56.10 - 2026-12-10 22:55:57
+2026-12-10 22:55:57,670 fail2ban.actions        [12977]: NOTICE  [sshd] Ban 192.168.56.10
+2026-12-10 23:05:57,116 fail2ban.actions        [12977]: NOTICE  [sshd] Unban 192.168.56.10
+
+===== CURRENT STATUS =====
+Status for the jail: sshd
+|- Filter
+|  |- Currently failed:	0
+|  |- Total failed:	5
+|  `- Journal matches:	_SYSTEMD_UNIT=ssh.service + _COMM=sshd
+`- Actions
+   |- Currently banned:	0
+   |- Total banned:	1
+   `- Banned IP list:	

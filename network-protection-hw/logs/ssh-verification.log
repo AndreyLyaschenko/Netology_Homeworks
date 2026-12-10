@@ -1,0 +1,10 @@
+дек 10 22:53:35 andr sshd-session[14991]: Invalid user kali from 192.168.56.10 port 39880
+дек 10 22:53:37 andr sshd-session[14991]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10
+дек 10 22:53:38 andr sshd-session[14991]: Failed password for invalid user kali from 192.168.56.10 port 39880 ssh2
+дек 10 22:53:52 andr sshd-session[14991]: Failed password for invalid user kali from 192.168.56.10 port 39880 ssh2
+дек 10 22:54:09 andr sshd-session[14991]: Connection closed by invalid user kali 192.168.56.10 port 39880 [preauth]
+дек 10 22:54:09 andr sshd-session[14991]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10
+дек 10 22:55:53 andr sshd-session[15138]: Invalid user kali from 192.168.56.10 port 37320
+дек 10 22:55:54 andr sshd-session[15138]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10
+дек 10 22:55:57 andr sshd-session[15138]: Failed password for invalid user kali from 192.168.56.10 port 37320 ssh2
+дек 10 22:57:54 andr sshd[14918]: Timeout before authentication for connection from 192.168.56.10 to 192.168.56.10, pid = 15138
